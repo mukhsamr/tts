@@ -1,0 +1,22 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "tts",
+	"compatibility_date": "2026-07-03",
+	"compatibility_flags": [
+		"nodejs_als"
+	],
+	"main": ".svelte-kit/cloudflare/_worker.js",
+	"assets": {
+		"binding": "ASSETS",
+		"directory": ".svelte-kit/cloudflare"
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "tts-db",
+			"database_id": "a8db461c-9846-41d5-9af7-ce152341b416"
+		}
+	],
+	"workers_dev": true,
+	"preview_urls": true
+}
